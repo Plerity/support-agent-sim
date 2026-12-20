@@ -1,0 +1,33 @@
+{
+ "advisory": true,
+ "agent": "ollama:gpt-oss:20b",
+ "enforce": true,
+ "policy": "v1",
+ "run_date": "2026-12-17",
+ "run_started_unix": 1797551301,
+ "scenarios": 90,
+ "seed_offset": 0,
+ "simulator": "claude:claude-haiku-5-5",
+ "split": "heldout",
+ "this_invocation": {
+  "estimated_usd": 0.4059,
+  "tokens_by_model": {
+   "claude-haiku-5-5": {
+    "cache_read": 172192,
+    "cache_write": 61307,
+    "calls": 345,
+    "input": 111072,
+    "output": 40198
+   },
+   "gpt-oss:20b": {
+    "cache_read": 0,
+    "cache_write": 0,
+    "calls": 762,
+    "input": 1555519,
+    "output": 57733
+   }
+  }
+ },
+ "this_invocation_errors": 0,
+ "version": "0.1.0"
+}

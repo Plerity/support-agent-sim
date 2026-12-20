@@ -1,0 +1,33 @@
+{
+ "advisory": true,
+ "agent": "claude:claude-haiku-5-5",
+ "enforce": true,
+ "policy": "v1",
+ "run_date": "2026-12-17",
+ "run_started_unix": 1797551185,
+ "scenarios": 20,
+ "seed_offset": 0,
+ "simulator": "ollama:gemma4:26b",
+ "split": "dev",
+ "this_invocation": {
+  "estimated_usd": 0.2638,
+  "tokens_by_model": {
+   "claude-haiku-5-5": {
+    "cache_read": 391285,
+    "cache_write": 0,
+    "calls": 139,
+    "input": 102809,
+    "output": 24370
+   },
+   "gemma4:26b": {
+    "cache_read": 0,
+    "cache_write": 0,
+    "calls": 81,
+    "input": 58100,
+    "output": 2885
+   }
+  }
+ },
+ "this_invocation_errors": 0,
+ "version": "0.1.0"
+}

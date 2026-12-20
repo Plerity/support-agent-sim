@@ -1,0 +1,58 @@
+{
+ "advisory": true,
+ "agent": "claude:claude-haiku-5-5",
+ "earlier_invocations": [
+  {
+   "errors": 0,
+   "run_date": "2026-12-17",
+   "usage": {
+    "estimated_usd": 1.2347,
+    "tokens_by_model": {
+     "claude-haiku-5-5": {
+      "cache_read": 1793155,
+      "cache_write": 2815,
+      "calls": 638,
+      "input": 467586,
+      "output": 116853
+     },
+     "gemma4:26b": {
+      "cache_read": 0,
+      "cache_write": 0,
+      "calls": 378,
+      "input": 270889,
+      "output": 13654
+     }
+    }
+   }
+  }
+ ],
+ "enforce": true,
+ "policy": "v1",
+ "run_date": "2026-12-17",
+ "run_started_unix": 1797550846,
+ "scenarios": 90,
+ "seed_offset": 0,
+ "simulator": "ollama:gemma4:26b",
+ "split": "heldout",
+ "this_invocation": {
+  "estimated_usd": 0.0282,
+  "tokens_by_model": {
+   "claude-haiku-5-5": {
+    "cache_read": 25335,
+    "cache_write": 5630,
+    "calls": 11,
+    "input": 6157,
+    "output": 2501
+   },
+   "gemma4:26b": {
+    "cache_read": 0,
+    "cache_write": 0,
+    "calls": 7,
+    "input": 5280,
+    "output": 285
+   }
+  }
+ },
+ "this_invocation_errors": 0,
+ "version": "0.1.0"
+}

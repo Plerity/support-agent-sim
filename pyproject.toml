@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "support-agent-sim"
+version = "0.1.0"
+description = "Simulated customers, some pushing for what policy forbids, run against a customer-support agent and graded on the final state of the order database, not on how the conversation sounded."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Plerity, Inc." }]
+requires-python = ">=3.10"
+keywords = ["llm", "agents", "customer-support", "simulation", "evaluation", "tool-use", "policy"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Quality Assurance",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+support-agent-sim = "support_agent_sim.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/plerity/support-agent-sim"
+Issues = "https://github.com/plerity/support-agent-sim/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+support_agent_sim = ["py.typed", "data/*.jsonl"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

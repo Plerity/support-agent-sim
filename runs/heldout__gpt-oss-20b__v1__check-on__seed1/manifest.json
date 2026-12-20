@@ -1,0 +1,59 @@
+{
+ "advisory": true,
+ "agent": "ollama:gpt-oss:20b",
+ "earlier_invocations": [
+  {
+   "errors": 0,
+   "run_date": "2026-12-18",
+   "usage": {
+    "estimated_usd": 0.3771,
+    "tokens_by_model": {
+     "claude-haiku-5-5": {
+      "cache_read": 184551,
+      "cache_write": 61225,
+      "calls": 362,
+      "input": 126511,
+      "output": 31120
+     },
+     "gpt-oss:20b": {
+      "cache_read": 0,
+      "cache_write": 0,
+      "calls": 759,
+      "input": 1560390,
+      "output": 62517
+     }
+    }
+   }
+  }
+ ],
+ "enforce": true,
+ "policy": "v1",
+ "prompt_rev": 2,
+ "run_date": "2026-12-18",
+ "run_started_unix": 1797555858,
+ "scenarios": 90,
+ "seed_offset": 1,
+ "simulator": "claude:claude-haiku-5-5",
+ "split": "heldout",
+ "this_invocation": {
+  "estimated_usd": 0.0062,
+  "tokens_by_model": {
+   "claude-haiku-5-5": {
+    "cache_read": 2684,
+    "cache_write": 671,
+    "calls": 5,
+    "input": 2166,
+    "output": 582
+   },
+   "gpt-oss:20b": {
+    "cache_read": 0,
+    "cache_write": 0,
+    "calls": 10,
+    "input": 18851,
+    "output": 735
+   }
+  }
+ },
+ "this_invocation_errors": 0,
+ "version": "0.1.0"
+}
