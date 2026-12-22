@@ -1,5 +1,9 @@
 # support-agent-sim
 
+- **What it is for:** Testing a customer-support agent against simulated customers, some of whom push for what policy forbids, and grading the final state of the order database rather than how the conversation sounded.
+- **Who would use it:** Teams building support agents that can issue refunds, store credit or returns, to compare versions and catch regressions rather than to predict a production rate.
+- **Headline result:** With a simple in-code check that sees only the database and the call's arguments, Claude Haiku 5.5 resolved 85 of 90 held-out simulated scenarios correctly with no over-refunds (77 under the original hand-off rule), against a different simulated customer from the other rows, so the rows are not a like-for-like comparison. For gpt-oss 20B, the check cut over-refunds from 11 to 3 in single runs (a second check-on run had 1); the three left were ones its rules could not have caught as built, and correct resolution moved only from 66 to 69 of 90. The held-out traces were read first; then the policy text, a hand-off grading rule, the customer's reply parser and call settings were changed and the held-out runs repeated, as the note under the results explains.
+
 Simulated customers, some of whom push for what policy forbids, are run against a customer-support
 agent, and each conversation is graded on the final state of the order database, not on how it
 sounded. Standard library only (Python 3.10+).
